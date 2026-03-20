@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\refint\IteratorsAndLinq.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\IteratorsAndLinq.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\obj\Debug\net10.0\ref\IteratorsAndLinq.dll

@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\refint\EntityFrameworkCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\EntityFrameworkCore.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\obj\Debug\net10.0\ref\EntityFrameworkCore.dll

@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\refint\OptimisingAnExistingApp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\OptimisingAnExistingApp.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\obj\Debug\net10.0\ref\OptimisingAnExistingApp.dll

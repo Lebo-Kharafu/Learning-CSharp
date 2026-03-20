@@ -1,0 +1,10 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\bin\Debug\netstandard2.0\ClassLibraryDemo.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\bin\Debug\netstandard2.0\ClassLibraryDemo.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\bin\Debug\netstandard2.0\ClassLibraryDemo.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.csproj.AssemblyReference.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\obj\Debug\netstandard2.0\ClassLibraryDemo.pdb

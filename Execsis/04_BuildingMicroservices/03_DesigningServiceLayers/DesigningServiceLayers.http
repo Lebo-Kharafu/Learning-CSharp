@@ -1,0 +1,6 @@
+@DesigningServiceLayers_HostAddress = http://localhost:5143
+
+GET {{DesigningServiceLayers_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

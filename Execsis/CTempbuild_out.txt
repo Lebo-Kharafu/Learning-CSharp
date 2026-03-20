@@ -1,0 +1,77 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  ClassesAndStructs -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\07_ClassesAndStructs\bin\Debug\net10.0\ClassesAndStructs.dll
+  LanguageBasicsPart2 -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.dll
+  ComplexTypes -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.dll
+  Events -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\11_Events\bin\Debug\net10.0\Events.dll
+  ObjectOrientation -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.dll
+  YourFirstCSharpProgram -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\04_YourFirstCSharpProgram\bin\Debug\net10.0\YourFirstCSharpProgram.dll
+  Generics -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\12_Generics\bin\Debug\net10.0\Generics.dll
+  IteratorsAndLinq -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\13_IteratorsAndLinq\bin\Debug\net10.0\IteratorsAndLinq.dll
+  Attributes -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\14_Attributes\bin\Debug\net10.0\Attributes.dll
+  Tooling -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\03_Tooling\bin\Debug\net10.0\Tooling.dll
+  Reflection -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\16_Reflection\bin\Debug\net10.0\Reflection.dll
+  ErrorHandling -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.dll
+  ClassLibraryDemo -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\bin\Debug\netstandard2.0\ClassLibraryDemo.dll
+  RetrievingAndModifyingData -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.dll
+  Lambdas -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.dll
+  Assemblies -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.dll
+  ThreadingAndAsync -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.dll
+  Serialization -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\19_Serialization\bin\Debug\net10.0\Serialization.dll
+  FileSystem -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\22_FileSystem\bin\Debug\net10.0\FileSystem.dll
+  IntroductionToDotNetCore -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.dll
+  ObjectLifecycleAndMemory -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.dll
+  NuGet -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.dll
+  EntityFrameworkCore -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\03_EntityFrameworkCore\bin\Debug\net10.0\EntityFrameworkCore.dll
+  IntroductionToTesting -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\24_IntroductionToTesting\bin\Debug\net10.0\IntroductionToTesting.dll
+  PerformanceInCSharp -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.dll
+  TheGarbageCollector -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.dll
+  LanguageBasicsPart1 -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\05_LanguageBasicsPart1\bin\Debug\net10.0\LanguageBasicsPart1.dll
+  Types -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\06_Types\bin\Debug\net10.0\Types.dll
+  IntroductionToCSharp -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.dll
+  Controllers -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\05_Controllers\bin\Debug\net10.0\Controllers.dll
+  UnitTestsForWebApis -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\10_UnitTestsForWebApis\bin\Debug\net10.0\UnitTestsForWebApis.dll
+  AsynchronousProgramming -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\04_AsynchronousProgramming\bin\Debug\net10.0\AsynchronousProgramming.dll
+  BenchmarkingAndMetrics -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.dll
+  ProfilingAndTools -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.dll
+  AspNetCoreWebApi -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\08_AspNetCoreWebApi\bin\Debug\net10.0\AspNetCoreWebApi.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(13,12): error CS0579: Duplicate 'System.Reflection.AssemblyCompanyAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(14,12): error CS0579: Duplicate 'System.Reflection.AssemblyConfigurationAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+  Models -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\07_Models\bin\Debug\net10.0\Models.dll
+  SwaggerHelpPages -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\09_SwaggerHelpPages\bin\Debug\net10.0\SwaggerHelpPages.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(15,12): error CS0579: Duplicate 'System.Reflection.AssemblyFileVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(16,12): error CS0579: Duplicate 'System.Reflection.AssemblyInformationalVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(17,12): error CS0579: Duplicate 'System.Reflection.AssemblyProductAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(18,12): error CS0579: Duplicate 'System.Reflection.AssemblyTitleAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(19,12): error CS0579: Duplicate 'System.Reflection.AssemblyVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+  Intro -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\01_Introduction\bin\Debug\net10.0\Intro.dll
+  DesigningServiceLayers -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\03_DesigningServiceLayers\bin\Debug\net10.0\DesigningServiceLayers.dll
+  WizardEmporiumUser -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\05_ConfiguringWizardEmporiumUser\bin\Debug\net10.0\WizardEmporiumUser.dll
+  WizardEmporiumStore -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\10_BuildingWizardEmporiumStore\bin\Debug\net10.0\WizardEmporiumStore.dll
+  DeliveryService -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\13_BuildingTheFinalMicroservice\bin\Debug\net10.0\DeliveryService.dll
+  AccountRepo -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\06_BuildingTheAccountRepo\bin\Debug\net10.0\AccountRepo.dll
+  AccountService -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\07_BuildingTheAccountService\bin\Debug\net10.0\AccountService.dll
+  OptimisingAnExistingApp -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\06_OptimisingAnExistingApp\bin\Debug\net10.0\OptimisingAnExistingApp.dll
+  ConfigureDI -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\09_ConfigureDI\bin\Debug\net10.0\ConfigureDI.dll
+  StoreController -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\12_CreatingTheStoreController\bin\Debug\net10.0\StoreController.dll
+  DeliveryController -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\14_CreatingTheDeliveryController\bin\Debug\net10.0\DeliveryController.dll
+  GettingStarted -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\02_GettingStarted\bin\Debug\net10.0\GettingStarted.dll
+  AccountController -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\08_AccountControllerSetup\bin\Debug\net10.0\AccountController.dll
+  ApiGateway -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\15_BuildingTheApiGateway\bin\Debug\net10.0\ApiGateway.dll
+  CreatingTheApplication -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\04_CreatingTheApplication\bin\Debug\net10.0\CreatingTheApplication.dll
+  StoreService -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\11_CreatingTheStoreService\bin\Debug\net10.0\StoreService.dll
+  DockerizeServices -> C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\04_BuildingMicroservices\16_DockerizeTheMicroservices\bin\Debug\net10.0\DockerizeServices.dll
+
+Build FAILED.
+
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(13,12): error CS0579: Duplicate 'System.Reflection.AssemblyCompanyAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(14,12): error CS0579: Duplicate 'System.Reflection.AssemblyConfigurationAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(15,12): error CS0579: Duplicate 'System.Reflection.AssemblyFileVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(16,12): error CS0579: Duplicate 'System.Reflection.AssemblyInformationalVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(17,12): error CS0579: Duplicate 'System.Reflection.AssemblyProductAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(18,12): error CS0579: Duplicate 'System.Reflection.AssemblyTitleAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs(19,12): error CS0579: Duplicate 'System.Reflection.AssemblyVersionAttribute' attribute [C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\DotNetStandard.csproj]
+    0 Warning(s)
+    7 Error(s)
+
+Time Elapsed 00:00:04.47

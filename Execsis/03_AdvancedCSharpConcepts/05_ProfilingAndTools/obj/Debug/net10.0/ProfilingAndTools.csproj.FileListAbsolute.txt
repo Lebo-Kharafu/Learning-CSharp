@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\bin\Debug\net10.0\ProfilingAndTools.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\refint\ProfilingAndTools.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ProfilingAndTools.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\05_ProfilingAndTools\obj\Debug\net10.0\ref\ProfilingAndTools.dll

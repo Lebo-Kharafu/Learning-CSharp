@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\bin\Debug\net10.0\NuGet.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\refint\NuGet.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\NuGet.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\02_NuGet\obj\Debug\net10.0\ref\NuGet.dll

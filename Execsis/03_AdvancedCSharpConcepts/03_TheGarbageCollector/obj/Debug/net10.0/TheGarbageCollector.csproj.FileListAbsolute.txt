@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\bin\Debug\net10.0\TheGarbageCollector.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\refint\TheGarbageCollector.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\TheGarbageCollector.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\03_TheGarbageCollector\obj\Debug\net10.0\ref\TheGarbageCollector.dll

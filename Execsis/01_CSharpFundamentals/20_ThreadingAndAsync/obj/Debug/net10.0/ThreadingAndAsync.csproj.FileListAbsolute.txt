@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\bin\Debug\net10.0\ThreadingAndAsync.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\refint\ThreadingAndAsync.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ThreadingAndAsync.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\20_ThreadingAndAsync\obj\Debug\net10.0\ref\ThreadingAndAsync.dll

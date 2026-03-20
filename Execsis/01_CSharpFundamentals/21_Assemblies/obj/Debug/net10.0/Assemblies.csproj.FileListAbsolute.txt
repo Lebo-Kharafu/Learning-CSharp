@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\bin\Debug\net10.0\Assemblies.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\refint\Assemblies.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\Assemblies.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\21_Assemblies\obj\Debug\net10.0\ref\Assemblies.dll

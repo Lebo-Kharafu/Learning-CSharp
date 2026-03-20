@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\bin\Debug\net10.0\ErrorHandling.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\refint\ErrorHandling.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ErrorHandling.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\17_ErrorHandling\obj\Debug\net10.0\ref\ErrorHandling.dll

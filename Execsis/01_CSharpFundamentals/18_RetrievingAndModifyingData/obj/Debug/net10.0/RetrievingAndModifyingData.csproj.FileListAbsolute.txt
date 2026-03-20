@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\bin\Debug\net10.0\RetrievingAndModifyingData.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\refint\RetrievingAndModifyingData.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\RetrievingAndModifyingData.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\18_RetrievingAndModifyingData\obj\Debug\net10.0\ref\RetrievingAndModifyingData.dll

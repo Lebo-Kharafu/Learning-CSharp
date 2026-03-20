@@ -1,0 +1,6 @@
+@WizardEmporiumStore_HostAddress = http://localhost:5125
+
+GET {{WizardEmporiumStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\bin\Debug\net10.0\ComplexTypes.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\refint\ComplexTypes.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ComplexTypes.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\09_ComplexTypes\obj\Debug\net10.0\ref\ComplexTypes.dll

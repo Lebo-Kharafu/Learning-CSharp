@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\bin\Debug\net10.0\Lambdas.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\refint\Lambdas.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\Lambdas.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\15_Lambdas\obj\Debug\net10.0\ref\Lambdas.dll

@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\bin\Debug\net10.0\IntroductionToCSharp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\refint\IntroductionToCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\IntroductionToCSharp.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\01_IntroductionToCSharp\obj\Debug\net10.0\ref\IntroductionToCSharp.dll

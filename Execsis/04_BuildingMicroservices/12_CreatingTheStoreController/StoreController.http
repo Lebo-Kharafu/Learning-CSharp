@@ -1,0 +1,6 @@
+@StoreController_HostAddress = http://localhost:5076
+
+GET {{StoreController_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

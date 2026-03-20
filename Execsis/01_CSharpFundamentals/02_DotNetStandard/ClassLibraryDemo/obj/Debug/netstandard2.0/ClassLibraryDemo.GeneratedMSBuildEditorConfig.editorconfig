@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = ClassLibraryDemo
+build_property.ProjectDir = C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\ClassLibraryDemo\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

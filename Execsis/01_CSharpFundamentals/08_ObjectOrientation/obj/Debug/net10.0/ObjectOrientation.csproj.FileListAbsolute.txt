@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\bin\Debug\net10.0\ObjectOrientation.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\refint\ObjectOrientation.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ObjectOrientation.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\08_ObjectOrientation\obj\Debug\net10.0\ref\ObjectOrientation.dll

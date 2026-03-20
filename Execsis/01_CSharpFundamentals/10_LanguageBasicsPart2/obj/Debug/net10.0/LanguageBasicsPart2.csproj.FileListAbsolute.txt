@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\bin\Debug\net10.0\LanguageBasicsPart2.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\refint\LanguageBasicsPart2.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\LanguageBasicsPart2.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\10_LanguageBasicsPart2\obj\Debug\net10.0\ref\LanguageBasicsPart2.dll

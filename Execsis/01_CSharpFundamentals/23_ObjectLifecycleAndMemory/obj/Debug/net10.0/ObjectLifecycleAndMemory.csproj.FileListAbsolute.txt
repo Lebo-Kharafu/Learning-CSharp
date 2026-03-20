@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\bin\Debug\net10.0\ObjectLifecycleAndMemory.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\refint\ObjectLifecycleAndMemory.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ObjectLifecycleAndMemory.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\23_ObjectLifecycleAndMemory\obj\Debug\net10.0\ref\ObjectLifecycleAndMemory.dll

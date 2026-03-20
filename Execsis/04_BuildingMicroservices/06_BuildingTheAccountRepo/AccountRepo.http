@@ -1,0 +1,6 @@
+@AccountRepo_HostAddress = http://localhost:5213
+
+GET {{AccountRepo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

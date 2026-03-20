@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DesigningServiceLayers/1.0.0": {
+        "runtime": {
+          "DesigningServiceLayers.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DesigningServiceLayers/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

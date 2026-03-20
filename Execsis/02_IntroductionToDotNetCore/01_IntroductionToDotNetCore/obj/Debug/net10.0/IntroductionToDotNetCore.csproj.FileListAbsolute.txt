@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\bin\Debug\net10.0\IntroductionToDotNetCore.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\refint\IntroductionToDotNetCore.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\IntroductionToDotNetCore.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\02_IntroductionToDotNetCore\01_IntroductionToDotNetCore\obj\Debug\net10.0\ref\IntroductionToDotNetCore.dll

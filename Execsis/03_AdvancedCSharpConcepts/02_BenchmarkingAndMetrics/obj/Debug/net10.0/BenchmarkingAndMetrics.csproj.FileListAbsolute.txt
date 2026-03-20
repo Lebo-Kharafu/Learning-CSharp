@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\bin\Debug\net10.0\BenchmarkingAndMetrics.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\refint\BenchmarkingAndMetrics.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\BenchmarkingAndMetrics.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\02_BenchmarkingAndMetrics\obj\Debug\net10.0\ref\BenchmarkingAndMetrics.dll

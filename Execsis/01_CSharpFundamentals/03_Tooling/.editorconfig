@@ -1,0 +1,11 @@
+# EditorConfig — C# Style Configuration
+# TODO: Configure code analysis warnings and style rules
+
+root = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true

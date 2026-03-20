@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\bin\Debug\net10.0\PerformanceInCSharp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\refint\PerformanceInCSharp.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\PerformanceInCSharp.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\03_AdvancedCSharpConcepts\01_PerformanceInCSharp\obj\Debug\net10.0\ref\PerformanceInCSharp.dll

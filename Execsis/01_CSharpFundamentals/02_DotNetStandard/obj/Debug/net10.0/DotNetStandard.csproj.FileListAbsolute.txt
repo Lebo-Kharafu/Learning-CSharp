@@ -1,0 +1,14 @@
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfoInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.AssemblyInfo.cs
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.csproj.CoreCompileInputs.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\bin\Debug\net10.0\DotNetStandard.exe
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\bin\Debug\net10.0\DotNetStandard.deps.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\bin\Debug\net10.0\DotNetStandard.runtimeconfig.json
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\bin\Debug\net10.0\DotNetStandard.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\bin\Debug\net10.0\DotNetStandard.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\refint\DotNetStandard.dll
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.pdb
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\DotNetStandard.genruntimeconfig.cache
+C:\Users\LeboK\Documents\Repos\Github\C#\Execsis\01_CSharpFundamentals\02_DotNetStandard\obj\Debug\net10.0\ref\DotNetStandard.dll
